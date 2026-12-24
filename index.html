@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habit Tracker — RAZY</title>
+<meta name="description" content="Track daily habits with streaks and a 14-day view. Saved only in your browser — no account needed.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <p class="eyebrow">RAZY · Daily tool</p>
+  <h1>Habit Tracker</h1>
+  <p class="sub">Small steps, every day. Tap a day to mark it done.</p>
+</header>
+<main>
+  <form id="add" class="add">
+    <input id="name" type="text" maxlength="60" placeholder="New habit — e.g. Read 10 pages" aria-label="New habit name">
+    <button type="submit">Add habit</button>
+  </form>
+  <section id="list" aria-label="Your habits"></section>
+  <p id="empty" class="empty">No habits yet. Add your first one above — it stays saved in this browser.</p>
+</main>
+<footer>Your habits are stored only in this browser (localStorage). Nothing is uploaded.</footer>
+<p id="toast" role="status" aria-live="polite"></p>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

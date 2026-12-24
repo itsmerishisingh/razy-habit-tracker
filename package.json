@@ -1,0 +1,1 @@
+{"author":"Rishi Singh","description":"Track daily habits with current streak, best streak and 30-day completion, saved only in the browser.","license":"MIT","name":"razy-habit-tracker","private":true,"scripts":{"start":"npx --yes serve .","test":"node --test"},"type":"module","version":"1.0.0"}

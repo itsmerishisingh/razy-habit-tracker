@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 24px 16px 48px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #0c2422; color: #e6f4f1;
+}
+.topbar, main, footer { max-width: 760px; margin: 0 auto; }
+.eyebrow { letter-spacing: .18em; text-transform: uppercase; font-size: 12px; color: #2dd4bf; margin: 0; }
+h1 { font-size: clamp(32px, 7vw, 52px); margin: 6px 0; line-height: 1.05; }
+.sub { color: #9fc6bf; margin: 0 0 20px; }
+.add { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+input, button { font: inherit; font-size: 16px; padding: 12px 16px; border-radius: 14px; max-width: 100%; }
+input { flex: 1 1 240px; border: 1px solid #1f4a45; background: #123330; color: inherit; }
+button { border: 0; background: #2dd4bf; color: #06231f; font-weight: 700; cursor: pointer; }
+button:hover { filter: brightness(1.08); }
+.habit { background: #123330; border: 1px solid #1f4a45; border-radius: 20px; padding: 18px; margin-bottom: 14px; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h2 { margin: 0; font-size: clamp(19px, 4vw, 24px); overflow-wrap: anywhere; }
+.delete { background: transparent; color: #f0a3a3; padding: 6px 10px; font-weight: 400; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px 16px; color: #9fc6bf; margin: 10px 0 14px; font-size: 14px; }
+.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin-bottom: 14px; }
+.day { background: #0c2422; color: #9fc6bf; border: 1px solid #1f4a45; padding: 10px 0; border-radius: 12px; font-weight: 400; }
+.day.done { background: #2dd4bf; color: #06231f; font-weight: 700; }
+.day.today { outline: 2px solid #fbbf24; outline-offset: 1px; }
+.today-btn { width: 100%; }
+.empty { color: #9fc6bf; }
+footer { color: #9fc6bf; margin-top: 32px; font-size: 14px; }
+#toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: #e6f4f1; color: #06231f; padding: 10px 18px; border-radius: 999px; margin: 0; }
+#toast:empty { display: none; }
